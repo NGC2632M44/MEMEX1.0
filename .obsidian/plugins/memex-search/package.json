@@ -1,0 +1,16 @@
+{
+  "name": "memex-search",
+  "version": "0.1.0",
+  "description": "Obsidian 插件：调用本地 MEMEX2.0 FastAPI 做混合检索。",
+  "private": true,
+  "scripts": {
+    "build": "node esbuild.config.mjs production",
+    "dev": "node esbuild.config.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "esbuild": "0.21.5",
+    "obsidian": "^1.13.1",
+    "typescript": "5.4.5"
+  }
+}

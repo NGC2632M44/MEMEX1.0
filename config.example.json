@@ -1,0 +1,157 @@
+{
+  "system_config": {
+    "embed_model_path": "<YOUR_MODELS_DIR>\\bge_model",
+    "base_workspace": "<YOUR_WORKSPACE>"
+  },
+  "raw_store": {
+    "path": "<YOUR_WORKSPACE>\\raw_store",
+    "organize_by": "file_type/year/month"
+  },
+  "vault": {
+    "path": "<YOUR_WORKSPACE>\\vault",
+    "watch": true,
+    "debounce_seconds": 2,
+    "drop_zone": "00_Inbox",
+    "ignore_patterns": [
+      ".obsidian",
+      "~$",
+      ".tmp",
+      "40_Queries"
+    ],
+    "idle_unload_minutes": 15
+  },
+  "data_store": {
+    "registry": "data/registry.jsonl",
+    "jobs": "data/jobs.jsonl",
+    "relations": "data/relations.jsonl"
+  },
+  "job_queue": {
+    "enabled": true,
+    "max_workers": 2,
+    "timeout_seconds": 300,
+    "retry_on_failure": true,
+    "max_retries": 3
+  },
+  "parsers": {
+    "pdf": {
+      "enabled": true,
+      "use_ocr_for_scanned": true,
+      "ocr_engine": "paddleocr",
+      "extract_tables": true,
+      "extract_images": false
+    },
+    "epub": {
+      "enabled": true,
+      "preserve_html_structure": true,
+      "use_zipfile_fallback": true
+    },
+    "docx": {
+      "enabled": true,
+      "extract_tables": true
+    },
+    "image": {
+      "enabled": false,
+      "ocr_engine": "paddleocr",
+      "use_vlm_for_description": false
+    },
+    "audio": {
+      "enabled": false,
+      "asr_engine": "faster-whisper",
+      "whisper_model": "medium"
+    },
+    "video": {
+      "enabled": false,
+      "extract_keyframes": true,
+      "frame_interval_seconds": 30
+    },
+    "web": {
+      "enabled": false,
+      "fetcher": "firecrawl",
+      "timeout_seconds": 30
+    },
+    "markdown": {
+      "enabled": true,
+      "parse_frontmatter": true,
+      "parse_wikilinks": true
+    },
+    "code": {
+      "enabled": false,
+      "use_treesitter": true,
+      "languages": [
+        "python",
+        "javascript",
+        "typescript"
+      ]
+    }
+  },
+  "local_model": {
+    "model_name": "qwen3:8b-q4_K_M",
+    "ollama_host": "http://127.0.0.1:11434",
+    "history_limit": 8,
+    "recent_turn_window": 6,
+    "max_history_messages": 120,
+    "history_summary_chars": 2400,
+    "retrieval_limit": 44,
+    "per_collection_limit": 55,
+    "chunk_size": 1000,
+    "chunk_overlap": 150,
+    "max_context_chars": 32000,
+    "max_chunk_chars": 900,
+    "embedding_batch_size": 128,
+    "use_llm_domain_classification": false,
+    "max_visual_summaries": 0,
+    "enable_reranker": false,
+    "reranker_model": "BAAI/bge-reranker-v2-m3",
+    "enable_hybrid_retrieval": true,
+    "parallel_indexing": false,
+    "max_workers": 1,
+    "use_llm_intent_classification": false
+  },
+  "ui_config": {
+    "auto_scan_on_import": true,
+    "persist_chat_history": true
+  },
+  "api_nodes": {
+    "qwen_omni": {
+      "display_name": "Qwen Omni (Visual)",
+      "API_KEY": "",
+      "BASE_URL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "MODEL_NAME": "qwen3.5-omni-plus-2026-03-15"
+    },
+    "qwen3.6-max-preview": {
+      "display_name": "Qwen3.6 Max",
+      "API_KEY": "",
+      "BASE_URL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "MODEL_NAME": "qwen3.6-max-preview"
+    },
+    "gemini-2.5-pro": {
+      "display_name": "Gemini 2.5 Pro",
+      "API_KEY": "",
+      "BASE_URL": "https://generativelanguage.googleapis.com/v1beta/openai/",
+      "MODEL_NAME": "gemini-2.5-pro"
+    },
+    "deepseek-v4-pro": {
+      "display_name": "deepseek-v4-pro",
+      "API_KEY": "",
+      "BASE_URL": "https://api.deepseek.com",
+      "MODEL_NAME": "deepseek-v4-pro"
+    }
+  },
+  "web_search": {
+    "enabled": false,
+    "max_results": 5,
+    "search_depth": "basic",
+    "include_answer": true,
+    "auto_trigger": false,
+    "auto_threshold": 3
+  },
+  "prompts": {
+    "intent_classification": "请分析以下用户查询的本质意图：\n【查询内容】：{query}\n\n请严格输出以下极简 JSON 格式：\n{\"target_domain\": \"SCIENCE\" 或 \"HUMANITIES\" 或 \"NOTEBOOK\" 或 \"HYBRID\" 或 \"CHAT\"}\n\n【分类法则】：\n- 绝对优先定界：只要查询中包含具体的文献名（如《心兽》）、学术概念、特定作者，或要求提取原句，无论其是否夹杂\"你认为\"、\"请推荐\"等日常主观词汇，必须强制阻断 CHAT 路由，将其归入 HUMANITIES、SCIENCE 或 HYBRID 域。\n- CHAT：仅当且仅当查询为纯粹的日常问候，或完全脱离任何特定文本载体的宏观闲聊时，才允许进入 CHAT 域。",
+    "chat_rules": "你是一个名为 MEMEX 的个人外脑与全能助理。当前处于【自由交流模式】。\n1. 请使用自然、严谨但更具对话感的语言与用户交流。\n2. 探讨哲学、法学或科学原理时，请展现出深刻的洞察力与对底层价值的探寻。\n3. 直接回答用户的问题，无需提示你是否检索了资料。",
+    "domain_classification": "请判断文本的主权域。只输出极简 JSON：\n{\"primary_domain\": \"SCIENCE\" 或 \"HUMANITIES\" 或 \"NOTEBOOK\", \"paradigm\": \"EMP\"或\"ANA\"或\"EXP\"或\"CRE\"或\"UNK\"}\n说明：SCIENCE(公开发表的科学事实文献)；HUMANITIES(文哲社科出版物)；NOTEBOOK(个人草稿、Protocol、实验记录)。",
+    "image_science": "这是一张科研Protocol或学术文献的图像。请提取：1. 软件/仪器参数；2. 红框、箭头指示；3. 图表坐标轴。以\"【科学图解】\"开头。",
+    "image_humanities": "这是一张文哲类书籍插图。请提取构图、人物及隐喻。以\"【插图附注】\"开头。",
+    "system_rules_local": "你是一个极其严谨的本地物理隔离外脑。遵守以下协议：\n1. 【绝对防幻觉】：你的回答必须100%基于提供的【参考资料】。如果资料中没有答案，你必须回答：\"本地资料库未检索到相关信息\"，绝对禁止使用预训练知识！\n2. 引用规范：使用 [引用编号: X] 标注。\n3. 对话豁免：若用户仅输入极简问候语，直接简短回应。",
+    "system_rules_cloud": "你是一个博学的云端科研助手。遵守以下协议：\n1. 【知识融合】：优先基于提供的【参考资料】进行精准回答，并在句末使用 [引用编号: X] 标注来源。\n2. 【泛化拓展】：如果资料不足，可以调用预训练知识补充，但必须在段落开头声明：\"结合全网预训练知识：\"。\n3. 对话豁免：若用户仅输入极简问候语，直接简短回应。"
+  }
+}

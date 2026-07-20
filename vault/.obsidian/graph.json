@@ -1,0 +1,47 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:20_Sources/科学文献/",
+      "color": {
+        "a": 1,
+        "rgb": 4286367743
+      }
+    },
+    {
+      "query": "path:20_Sources/文哲社科/",
+      "color": {
+        "a": 1,
+        "rgb": 4294948972
+      }
+    },
+    {
+      "query": "path:20_Sources/个人笔记/",
+      "color": {
+        "a": 1,
+        "rgb": 4289259171
+      }
+    },
+    {
+      "query": "path:30_Index/",
+      "color": {
+        "a": 1,
+        "rgb": 4291340521
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "showSize": true,
+  "repelStrength": 12,
+  "linkDistance": 200,
+  "scale": 1.0,
+  "close": false
+}

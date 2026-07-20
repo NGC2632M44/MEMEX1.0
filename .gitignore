@@ -1,0 +1,90 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# ── 虚拟环境 ──
+venv/
+.venv/
+env/
+ENV/
+
+# ── MEMEX 大数据/二进制（不上传，用户自己生成）──
+qdrant_storage/
+qdrant_storage_backup*/
+qdrant_test50/
+Archive/
+raw_store/
+data/
+!data/.gitkeep
+conversations/
+InBox/
+InBox_test50/
+vault_backup_*/
+lightRAG.pdf
+batch_rebuild*.log
+rebuild*.log
+subprocess_rebuild*.log
+*.log
+simm_debug.html
+sic_*.txt
+
+# ── vault 个人知识库笔记（只留骨架结构，不含笔记内容）──
+vault/20_Sources/
+vault/40_Queries/
+vault/00_Inbox/
+vault/10_Notes/
+vault/30_Index/*.md
+
+# ── 密钥/环境 ──
+config.json
+.env
+.env.local
+*.key
+secrets.json
+
+# ── 备份 ──
+backup_memex_engine/
+graphify-out/
+
+# ── 临时/缓存 ──
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# ── 个人 vault 杂散文件 ──
+个人笔记.md
+未命名.canvas
+未命名.base
+*.canvas
+*.base
+
+# ── 工程交接文档（私人工作流记录，不上传）──
+MEMEX2.0_会话交接文档_*.md
+MEMEX2.0_Protocol_工作流速查.md
+MEMEX2.0_多模态知识库改造方案.md
+MEMEX2.0_归档报告与Protocol.md
+README-zh.md
+README_zh_RAGANYTHING.md
+README_zh_RAGFLOW.md
+
+# ── Obsidian 插件构建产物 ──
+.obsidian/plugins/memex-search/main.js
+.obsidian/plugins/memex-search/node_modules/
+.obsidian/plugins/memex-search/package-lock.json
+.obsidian/workspace.json.bak
+
+# ── IDE ──
+.idea/
+.vscode/
+*.code-workspace

@@ -1,0 +1,9 @@
+{
+	"id": "memex-search",
+	"name": "MEMEX2.0 混合检索",
+	"version": "0.2.0",
+	"minAppVersion": "1.4.0",
+	"description": "向量+BM25+关联混合检索 / 文档库图谱高亮居中+多链接 / RAG 通路问答（接本地 FastAPI + Ollama）",
+	"author": "MEMEX2.0",
+	"isDesktopOnly": true
+}

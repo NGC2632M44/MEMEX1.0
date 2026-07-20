@@ -1,0 +1,225 @@
+{
+  "main": {
+    "id": "51b5bf39631e52fd",
+    "type": "split",
+    "children": [
+      {
+        "id": "47a529b0af7c696a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2eede73079b4c739",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "vault/20_Sources/科学文献/造彩虹的人.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "造彩虹的人"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "eb798522c5895ddf",
+    "type": "split",
+    "children": [
+      {
+        "id": "28e8878621a557d2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cbbdef298486f99a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "84af3ea9ec6bc0b4",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "cbc91883fd3094ce",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 205.5
+  },
+  "right": {
+    "id": "476c06f17df114b0",
+    "type": "split",
+    "children": [
+      {
+        "id": "c67b9d1f8bde2684",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "89bdbad61a412a5e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "f177ef187a653095",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "13ec592923c1823e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "daf4019c4446b157",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "15b90355c37c19b2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "memex-search:MEMEX 混合检索": false
+    }
+  },
+  "active": "2eede73079b4c739",
+  "lastOpenFiles": [
+    "_tmp_anon.py",
+    "_tmp_anon.py.tmp.110216.28ee958182da",
+    "vault/20_Sources/科学文献/Nietzsche - 2018 - Sämtliche Werke Philosophische & Philologische Werke, Autobio.md",
+    "vault/20_Sources/科学文献/Autonomous sensing of the insulin peptide by an ol.md",
+    "api/app.py.tmp.110216.d8b1a0dd6307",
+    "api/app.py.tmp.110216.1cff985a9f56",
+    "_tmp_dbg2.py",
+    "_tmp_dbg2.py.tmp.110216.5c5e95427e41",
+    "_tmp_dbg.py",
+    "_tmp_dbg.py.tmp.110216.2c789f9d3f0c",
+    "_tmp_verify.py",
+    "_tmp_verify.py.tmp.110216.ccaacc07ce90",
+    "backup_memex_engine/README.md",
+    "backup_memex_engine/README.md.tmp.110216.fa6d4a1d7286",
+    "未命名.canvas",
+    "vault/30_Index/个人笔记 MOC.md",
+    "vault/20_Sources/科学文献/大设计.md",
+    "vault/20_Sources/科学文献/daemon_test_note.md",
+    "export_vault.md",
+    "api/README.md",
+    "MEMEX2.0_会话交接文档_20260714.md",
+    "vault/20_Sources/科学文献/大主宰.md",
+    "MEMEX2.0_归档报告与Protocol.md",
+    "MEMEX2.0_多模态知识库改造方案.md",
+    "未命名 1.canvas",
+    "vault/30_Index/科学文献 MOC.md",
+    "Archive/冰与火之歌（英文原版） 1c269933f5b08093bfaec42d454d1fa5_3.md",
+    "Archive/全世界受苦的人 1ed69933f5b080ca83bdc7f09044152e_3.md",
+    "Archive/傅雷家书 1c369933f5b080018bc8d1d75e1c4570_2.md",
+    "Archive/偶然、反讽与团结 1bf69933f5b08017ad89c0d6a7f7bf12_3.md",
+    "Archive/余秋雨散文集 1c369933f5b0804796bbf570bcceb256_3.md",
+    "Archive/伴月共生 1c369933f5b080168932d3d41e8cd52c_2.md",
+    "Archive/仙逆 1c169933f5b0805eb091e7275d4b0fd9_3.md",
+    "Archive/人间词话 1c369933f5b0805391a7f0511c9239a4_2.md",
+    "Archive/人类简史 1c169933f5b080db8cbfdd75a6d8f439_3.md",
+    "Archive/人民文学小说选刊（系列） 1c369933f5b080369762c12efb2c1da5_3.md",
+    "Archive/人妻约会指南 2e769933f5b0804787bafb12f7bf9216_3.md",
+    "Archive/乡土中国 1c369933f5b0800381e0c76fab94477f_3.md"
+  ]
+}

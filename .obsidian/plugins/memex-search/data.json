@@ -1,0 +1,7 @@
+{
+  "apiBase": "http://127.0.0.1:8787",
+  "defaultTop": 20,
+  "defaultDomain": "HYBRID",
+  "openNoteOnSelect": true,
+  "requestTimeoutMs": 30000
+}

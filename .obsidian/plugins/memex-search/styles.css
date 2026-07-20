@@ -1,0 +1,351 @@
+/* MEMEX2.0 搜索 Modal 排版 */
+
+/* Modal 窗口基础：脱离 Obsidian 默认居中，可定位 + 可拖动 */
+.memex-modal-window.memex-search-modal .modal {
+	position: fixed;
+	/* 默认仍居中（onOpen 拖动时切 fixed + 具体坐标） */
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%, -50%);
+	margin: 0;
+	width: 720px;
+	max-width: 90vw;
+	max-height: 90vh;
+	display: flex;
+	flex-direction: column;
+}
+.memex-modal-window.memex-search-modal .modal.is-pinned {
+	z-index: 9999;
+	box-shadow: 0 8px 40px rgba(0,0,0,0.5);
+}
+.memex-modal-window.memex-search-modal .modal.is-minimized {
+	max-height: none;
+}
+
+/* 可拖动 header */
+.memex-win-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 8px 12px;
+	cursor: move;
+	border-bottom: 1px solid var(--background-modifier-border);
+	background: var(--background-secondary);
+	border-radius: 8px 8px 0 0;
+	user-select: none;
+}
+.memex-win-header.is-pinned {
+	background: var(--background-modifier-success);
+}
+.memex-win-title {
+	font-weight: 600;
+	font-size: var(--font-ui-small);
+}
+.memex-win-ctrl {
+	display: flex;
+	gap: 4px;
+}
+.memex-win-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 24px;
+	height: 24px;
+	border-radius: 4px;
+	cursor: pointer;
+	font-size: 14px;
+	color: var(--text-muted);
+}
+.memex-win-btn:hover {
+	background: var(--background-modifier-hover);
+	color: var(--text-normal);
+}
+.memex-win-close:hover {
+	background: var(--background-modifier-error);
+	color: var(--text-on-accent);
+}
+
+.memex-win-body {
+	padding: 12px;
+	overflow-y: auto;
+	flex: 1;
+}
+
+.memex-search-modal .memex-input-row {
+	display: flex;
+	gap: 8px;
+	margin-bottom: 8px;
+}
+
+.memex-query-input {
+	flex: 1;
+}
+
+.memex-ctrl-row {
+	display: flex;
+	gap: 12px;
+	align-items: flex-end;
+	margin-bottom: 8px;
+	flex-wrap: wrap;
+}
+
+.memex-field {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	font-size: var(--font-ui-smaller);
+}
+
+.memex-field label {
+	color: var(--text-muted);
+}
+
+.memex-search-btn {
+	margin-left: auto;
+}
+
+.memex-status {
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+	padding: 4px 0;
+	min-height: 1.4em;
+}
+
+.memex-chain-row {
+	display: flex;
+	gap: 8px;
+	margin: 8px 0;
+	flex-wrap: wrap;
+}
+
+.memex-chain-btn,
+.memex-answer-btn {
+	font-size: var(--font-ui-smaller);
+}
+
+.memex-answer-btn {
+	background: var(--interactive-accent);
+	color: var(--text-on-accent);
+}
+
+/* 结果行内操作按钮 */
+.memex-hit-actions {
+	display: flex;
+	gap: 4px;
+	margin: 4px 0;
+}
+
+.memex-mini-btn {
+	font-size: var(--font-ui-smaller);
+	padding: 1px 8px;
+	border-radius: 4px;
+}
+
+.memex-mini-primary {
+	background: var(--interactive-accent);
+	color: var(--text-on-accent);
+}
+
+/* AI 答案区 */
+.memex-answer {
+	margin: 8px 0;
+	padding: 10px;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 6px;
+	background: var(--background-secondary);
+}
+
+.memex-answer:empty {
+	display: none;
+}
+
+.memex-answer-title {
+	font-weight: 600;
+	margin-bottom: 6px;
+}
+
+.memex-answer-body {
+	font-size: var(--font-ui-small);
+	line-height: 1.6;
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.memex-answer-actions {
+	margin-top: 8px;
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+/* 结果列表 */
+.memex-results {
+	max-height: 45vh;
+	overflow-y: auto;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.memex-empty {
+	color: var(--text-muted);
+	padding: 12px;
+	text-align: center;
+}
+
+.memex-hit {
+	padding: 8px 10px;
+	border-radius: 6px;
+	border: 1px solid var(--background-modifier-border);
+	cursor: pointer;
+	transition: background 0.1s;
+}
+
+.memex-hit:hover {
+	background: var(--background-modifier-hover);
+}
+
+.memex-hit-head {
+	display: flex;
+	gap: 6px;
+	align-items: center;
+	margin-bottom: 4px;
+	flex-wrap: wrap;
+}
+
+.memex-badge {
+	font-size: var(--font-ui-smaller);
+	padding: 1px 6px;
+	border-radius: 3px;
+	font-family: var(--font-monospace);
+}
+
+.memex-score {
+	background: var(--background-modifier-success);
+	color: var(--text-on-accent);
+}
+
+.memex-domain {
+	background: var(--background-modifier-border);
+	color: var(--text-normal);
+}
+
+.memex-src {
+	font-weight: 600;
+	flex: 1;
+	min-width: 0;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.memex-snippet {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+	line-height: 1.4;
+}
+
+.memex-footer {
+	margin-top: 12px;
+	display: flex;
+	justify-content: flex-end;
+}
+
+/* 逻辑链侧边面板 */
+.memex-logic-chain {
+	padding: 10px 12px;
+	border-top: 1px solid var(--background-modifier-border);
+	background: var(--background-primary);
+	max-height: 30vh;
+	overflow-y: auto;
+}
+
+.memex-chain-title {
+	font-weight: 600;
+	font-size: var(--font-ui-smaller);
+	margin-bottom: 8px;
+	color: var(--text-normal);
+}
+
+.memex-chain-item {
+	display: flex;
+	gap: 8px;
+	padding: 6px;
+	border-radius: 4px;
+	cursor: pointer;
+	border-left: 3px solid var(--interactive-accent);
+	margin-bottom: 4px;
+}
+
+.memex-chain-item:hover {
+	background: var(--background-modifier-hover);
+}
+
+.memex-chain-idx {
+	font-weight: 700;
+	color: var(--interactive-accent);
+	min-width: 18px;
+	font-size: var(--font-ui-smaller);
+}
+
+.memex-chain-body {
+	flex: 1;
+	min-width: 0;
+}
+
+.memex-chain-file {
+	font-weight: 600;
+	font-size: var(--font-ui-smaller);
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.memex-chain-meta {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+	margin: 2px 0;
+}
+
+.memex-chain-why {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	align-items: center;
+	margin: 4px 0;
+}
+
+.memex-chain-why-label {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+	margin-right: 4px;
+}
+
+.memex-chain-kw {
+	font-size: var(--font-ui-smaller);
+	padding: 1px 6px;
+	border-radius: 3px;
+	background: var(--background-modifier-success);
+	color: var(--text-on-accent);
+}
+
+.memex-chain-snippet {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+	line-height: 1.4;
+	margin-top: 2px;
+}
+
+/* 设置页 LLM 节点编辑器 */
+.memex-llm-node-editors {
+	padding: 8px;
+	margin: 8px 0;
+	border: 1px dashed var(--background-modifier-border);
+	border-radius: 6px;
+	background: var(--background-secondary);
+}
+.memex-llm-node-editors h4 {
+	margin: 0 0 8px 0;
+	font-size: var(--font-ui-small);
+}

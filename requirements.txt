@@ -1,0 +1,57 @@
+# MEMEX2.0 依赖清单
+# 生成于 2026-07-13
+# 用法: pip install -r requirements.txt
+
+# ── 核心框架 ──
+langchain-community>=0.2.0
+langchain-core>=0.2.0
+langchain-huggingface>=0.1.0
+langchain-qdrant>=0.1.0
+langchain-text-splitters>=0.2.0
+
+# ── 向量数据库 ──
+qdrant-client>=1.9.0
+
+# ── 嵌入与重排序模型 ──
+sentence-transformers>=3.0.0
+transformers>=4.40.0
+torch>=2.0.0
+
+# ── LLM API ──
+openai>=1.30.0
+requests>=2.31.0
+
+# ── 文档解析 ──
+PyMuPDF>=1.24.0
+docx2txt>=0.8
+markdown>=3.6
+
+# ── UI ──
+PySide6>=6.7.0
+qdarktheme>=2.1.0
+
+# ── Phase 5: REST API ──
+fastapi>=0.110
+uvicorn[standard]>=0.29
+
+# ── 工具库 ──
+numpy>=1.26.0
+
+# ── 可选:Web 搜索 ──
+# tavily-python>=0.3.0
+
+# ── 可选:OCR (扫描件) ──
+# pytesseract>=0.3.10
+# paddleocr>=2.7.0
+
+# ── 可选:EPUB 增强 ──
+# ebooklib>=0.18
+
+# ── 可选:中文分词 ──
+# jieba>=0.42.1
+
+# ── 可选:关系图谱 ──
+# networkx>=3.3
+
+# ── 可选:全文检索 ──
+# whoosh>=2.7.4
